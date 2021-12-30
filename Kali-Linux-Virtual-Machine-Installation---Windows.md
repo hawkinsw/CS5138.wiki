@@ -1,1 +1,0 @@
-## Kali Linux Virtual Machine Installation - Windows
