@@ -2,8 +2,8 @@
 
 ### Install Kali Linux Virtual Machine
 
-Windows
+[Windows](https://github.com/hawkinsw/CS5138/wiki/Kali-Linux-Virtual-Machine-Installation-on-Windows)
 
-MacOS
+[macOS](https://github.com/hawkinsw/CS5138/wiki/Kali-Linux-Virtual-Machine-Installation-on-macOS)
 
-Linux
+[Linux](https://github.com/hawkinsw/CS5138/wiki/Kali-Linux-Virtual-Machine-Installation-on-Linux)
