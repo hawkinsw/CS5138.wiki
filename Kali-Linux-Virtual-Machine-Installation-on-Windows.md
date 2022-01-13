@@ -5,7 +5,6 @@
 2. Select the Bare Metal box OR scroll down to the Bare Metal section. Select the version of Kali that you'd like to install: 64-bit or 32-bit (I downloaded the 64-bit version). Each of the three boxes in this section contains a "download" button at the bottom-left of the box. Select this button on  box with the "recommended" text below it (It should be the center box with the text "Installer" on it). This will begin the download of the Kali ISO file. Select the appropriate download directory (E.g., downloads folder).
 3. Ensure you've previously installed VirtualBox (these directions will not go over the installation of this software). Open VirtualBox. Select the New button to create a new Virtual Machine (VM). A popup (dialog) box will open.
 4. Enter the name of the VM (E.g., "Kali"). Enter the folder in which the VM will reside (this may consume a large amount of space, so ensure a drive with plenty of space is selected). 
-If on Windows, and want to change the folder where the VM will reside, make sure you run VirtualBox with administrator privileges.
 Select the machine type as Linux. Select the version as Ubuntu x-bit where x is the version of Kali that was installed (I selected 64-bit to match my Kali ISO file download).
 5. The dialog's next page is for memory allocation. The value one enters for this will be dependent upon his/her system. For me, I entered 4096MB. As a recommendation, if you have at least 8GB of ram, set the memory size to at least 2048MB.
 6. On the next page, I selected “Create a virtual hard disk now” and clicked Create.
