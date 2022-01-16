@@ -85,6 +85,8 @@ Simple import the ova file into VirtualBox using the Tools interface. The defaul
 
 9. Click the create button and you now have a virtual machine set up for Kali Linux.
 
+10. If you want to increase or decrease the number of CPUs being used by the Kali machine, click settings for the machine, click system, click the processor tab, then move the selector to the desired amount.
+
 ### Installing Kali
 
 1. Click on your new VM, hit the setttings button in the main menu. Then click on the storage tab on the left side of the popup.
