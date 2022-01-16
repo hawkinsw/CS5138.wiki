@@ -14,6 +14,7 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 10. The Kali VM that was just created should now be visible in the left section of the VirtualBox window. To install the VMs, one must now select the Kali VM (it should be highlighted when selected) > Settings (button at the top in the right section) > Storage.
 11. In this section, under “Storage Devices,” the text should read “Controller: IDE”. To the right of this text are two icons. Click the round icon.
 12. In the dialog that appears, select Add. The file explorer will appear. Navigate to the Kali ISO file that was downloaded earlier and select Open. Now select the ISO that was just opened and click OK.
+--- NOTE: For one student, the path was was "Choose Disk" -> "Add" (top left) -> <Select downloaded kali iso in File Explorer> -> "Choose" -> "OK"
 13. Now, while the Kali VM is highlighted in the left section, select the green arrow Start icon in the right section. The VM will start.
 14. Upon starting, a “Select startup disk” dialog may appear with a drop down. Select the kali ISO file from the drop down.
 15. From there, follow the setup instructions. Once completed, Kali will be installed and available to use on your system.
