@@ -49,7 +49,7 @@ You have two ways of getting kali linux on your virtualbox setup:
 2. The "hard way" by using the [baremetal iso](https://www.kali.org/get-kali/#kali-bare-metal) on a brand new VM.
 
 ## OVA Setup
-Simple import the ova file into VirtualBox using the Tools interface. The default credentials are user: `kali` password: `kali`. If those don't work try the link below to see the kali wiki for the default credentials.
+Simple import the ova file into VirtualBox using the Tools interface. The default credentials are user: `kali` password: `kali`. If those don't work try the link below to see the kali wiki for the default credentials. After importing the ova successfully, you may benefit from adjusting the resources dedicated to the VM. It has been found that 4gb+ of RAM makes VMs run much smoother. However, about 1/2 of RAM should always be saved for the host system, starving it of RAM will slow everything down.
 
 [**Default Kali VM Credentials**](https://www.kali.org/docs/introduction/default-credentials/)
 
