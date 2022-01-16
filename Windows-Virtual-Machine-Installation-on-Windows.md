@@ -19,7 +19,7 @@
 16. For the size of the VM, like with the memory allocation, what one enters will be dependent upon his/her system. I assumed that Windows installations require a bit more storage, and I entered 50GB.
 17. The Win10 VM that was just created should now be visible in the left section of the VirtualBox window. To install the VMs, one must now select the Win10 VM (it should be highlighted when selected) > Settings (button at the top in the right section) > Storage.
 18. In this section, under “Storage Devices,” the text should read “Controller: IDE”. To the right of this text are two icons. Click the round icon.
-19. In the dialog that appears, select Add. The file explorer will appear. Navigate to the Kali ISO file that was downloaded earlier and select Open. Now select the ISO that was just opened and click OK. --- NOTE: For one student, the path was was "Choose Disk" -> "Add" (top left) -> -> "Choose" -> Right Click and remove "Empty" CD entry under SATA section -> "OK"
+19. In the dialog that appears, select Add. The file explorer will appear. Navigate to the Win10 ISO file that was downloaded earlier and select Open. Now select the ISO that was just opened and click OK. --- NOTE: For one student, the path was was "Choose Disk" -> "Add" (top left) -> -> "Choose" -> Right Click and remove "Empty" CD entry under SATA section -> "OK"
 20. Now, while the Win10 VM is highlighted in the left section, select the green arrow Start icon in the right section. The VM will start.
 21. From there, follow the setup instructions. Once completed, the Win10 VM will be installed and available to use on your system.
 22. INSTRUCTIONS DOUBLE CHECKED: Yes [] No [X]
