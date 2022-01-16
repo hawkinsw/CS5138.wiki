@@ -21,7 +21,7 @@
 18. In this section, under “Storage Devices,” the text should read “Controller: IDE”. To the right of this text are two icons. Click the round icon.
 19. In the dialog that appears, select Add. The file explorer will appear. Navigate to the Win10 ISO file that was downloaded earlier and select Open. Now select the ISO that was just opened and click OK. --- NOTE: For one student, the path was was "Choose Disk" -> "Add" (top left) -> -> "Choose" -> Right Click and remove "Empty" CD entry under SATA section -> "OK"
 20. Now, while the Win10 VM is highlighted in the left section, select the green arrow Start icon in the right section. The VM will start.
-21. From there, follow the setup instructions. Once completed, the Win10 VM will be installed and available to use on your system.
+21. From there, follow the setup instructions. Note - A windows product key is not necessary.  When asked, in the bottom right corner near the Next button, select the 'I don't have a product key' link.  Additionally, if the install options list Upgrade instead of Install, select the custom installer; The upgrade option does not work when installing via windows media creation.  Once completed, the Win10 VM will be installed and available to use on your system.
 22. INSTRUCTIONS DOUBLE CHECKED: Yes [] No [X]
 
 ### Install from OVA
