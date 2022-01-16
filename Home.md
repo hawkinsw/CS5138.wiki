@@ -11,3 +11,9 @@
 [macOS](https://github.com/hawkinsw/CS5138/wiki/Kali-Linux-Virtual-Machine-Installation-on-macOS)
 
 [Linux](https://github.com/hawkinsw/CS5138/wiki/Kali-Linux-Virtual-Machine-Installation-on-Linux)
+
+### Install Windows Virtual Machine
+
+[Windows](https://github.com/hawkinsw/CS5138/wiki/Windows-Virtual-Machine-Installation-on-Windows)
+
+[Linux](https://github.com/hawkinsw/CS5138/wiki/Windows-Virtual-Machine-Installation-on-Linux)
