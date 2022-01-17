@@ -21,5 +21,3 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 16. After installation, there are multiple settings you can twist to optimize the performance or make it more convenient. One of them is to enable the bidirectional clipboard and drag-n-drop. To do so, select your Kali Linux VM on Virtual Box -> Settings -> General -> Advanced -> Change to "Bidirectional" for Shared Clipboard and Drag'n'Drop
 17. INSTRUCTIONS DOUBLE CHECKED: Yes [X] No []
 
-Doc with Screenshots for instructions above(Does not include the full Windows install screens):
-(https://github.com/hawkinsw/CS5138/files/7884229/VirtualBox_Windows_Install_Screenshots.docx)
