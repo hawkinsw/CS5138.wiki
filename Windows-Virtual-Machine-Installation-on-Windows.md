@@ -23,7 +23,10 @@
 20. Now, while the Win10 VM is highlighted in the left section, select the green arrow Start icon in the right section. The VM will start.
 21. From there, follow the setup instructions. Note - A windows product key is not necessary.  When asked, in the bottom right corner near the Next button, select the 'I don't have a product key' link.  Additionally, if the install options list Upgrade instead of Install, select the custom installer; The upgrade option does not work when installing via windows media creation.  Once completed, the Win10 VM will be installed and available to use on your system.
 22. If you wish to use a local account instead of providing a Microsoft account during the boot-up process, use Settings > Network > Attached to 'Not attached' to allow you to skip providing a Microsoft account.
-23. INSTRUCTIONS DOUBLE CHECKED: Yes [] No [X]
+23. INSTRUCTIONS DOUBLE CHECKED: Yes [X] No []
+
+Doc with Screenshots for instructions above(Does not include the full Windows install screens):
+(https://github.com/hawkinsw/CS5138/files/7884229/VirtualBox_Windows_Install_Screenshots.docx)
 
 ### Install from OVA
 1. Download Windows 11 from https://developer.microsoft.com/en-us/windows/downloads/virtual-machines/ by selecting your preferred virtualization software. After the download completes, extract the virtual appliance from the .zip file.
