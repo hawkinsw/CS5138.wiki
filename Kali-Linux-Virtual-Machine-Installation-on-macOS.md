@@ -19,4 +19,5 @@ VirtualBox does not run on non-Intel architectures. Since I own an M1 Macbook, I
 8. Save and run the Kali VM and go throught the necessary steps to install the Kali operating system. 
 9. After installation is complete, shut down the operation system and close the VM. Now right click on the Kali Linux VM and click edit. 
 10. Go to the Drives tab and delete the drive you selected as USB containing the Kali linux iso. 
-11. Save and run the VM!
+11. Save and run the VM. 
+12. When you boot into Kali, an interactive UEFI shell will pop up. You can exit the shell by typing the command exit and press enter. From there on you can boot the device in EFI mode. To do that, click on Boot Maintenance Manager => Boot from file => NO VOLUME LABEL => <EFI> => <kali> => grubaa64.efi. 
