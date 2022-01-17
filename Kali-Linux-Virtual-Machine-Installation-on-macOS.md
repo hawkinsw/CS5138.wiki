@@ -1,6 +1,5 @@
 ## Kali Linux Virtual Machine Installation on macOS
 
-## Eva
 VirtualBox does not run on non-Intel architectures. Since I own an M1 Macbook, I opted to go for UTM since it was free and it unlike other free virtualization software, it was built for macOS. 
 
 ## Installing UTM
