@@ -43,5 +43,16 @@ Guide uses `Version 6.1.26_Ubuntu r145957` . To check version, go to `Help` > `A
 
   1. Hit `OK` and start up the machine
 
+# Troubleshooting
+
+  1. If VM is not starting up, with error similar to 
+
+> Failed to load ring-0 module 'VBoxEhciR0.r0' for device 'usb-xhci' (VERR_SYMBOL_VALUE_TOO_BIG).
+
+ first update extension packs. 
+
+> `sudo apt install virtualbox-ext-pack`
+
+
 
 (The rest of this guide has yet to be written...)
