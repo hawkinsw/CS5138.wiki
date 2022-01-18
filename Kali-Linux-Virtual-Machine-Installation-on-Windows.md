@@ -4,6 +4,8 @@
 2. Select the Bare Metal box OR scroll down to the Bare Metal section. Select the version of Kali that you'd like to install: 64-bit or 32-bit (I downloaded the 64-bit version). Each of the three boxes in this section contains a "download" button at the bottom-left of the box. Select this button on  box with the "recommended" text below it (It should be the center box with the text "Installer" on it). This will begin the download of the Kali ISO file. Select the appropriate download directory (E.g., downloads folder).
 
 **NOTE:: This download may take several minutes
+
+
 3. Ensure you've previously installed VirtualBox (these directions will not go over the installation of this software). Open VirtualBox. Select the New button to create a new Virtual Machine (VM). A popup (dialog) box will open.
 4. Enter the name of the VM (E.g., "Kali"). Enter the folder in which the VM will reside (this may consume a large amount of space, so ensure a drive with plenty of space is selected). 
 If on Windows, and want to change the folder where the VM will reside, make sure you run VirtualBox with administrator privileges.
