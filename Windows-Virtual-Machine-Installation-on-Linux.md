@@ -53,6 +53,6 @@ Guide uses `Version 6.1.26_Ubuntu r145957` . To check version, go to `Help` > `A
 
 > `sudo apt install virtualbox-ext-pack`
 
-
+  2. If adding the ISO media after creating the VM is too difficult, you can select "create a virtual hard disk now" as you create the VM. VirtualBox will ask you for a startup disk when you try to start the VM. You can then select the Windows ISO file acquired in the first step.
 
 (The rest of this guide has yet to be written...)
