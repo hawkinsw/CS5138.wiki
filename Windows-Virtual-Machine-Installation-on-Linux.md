@@ -55,4 +55,12 @@ Guide uses `Version 6.1.26_Ubuntu r145957` . To check version, go to `Help` > `A
 
   2. If adding the ISO media after creating the VM is too difficult, you can select "create a virtual hard disk now" as you create the VM. VirtualBox will ask you for a startup disk when you try to start the VM. You can then select the Windows ISO file acquired in the first step.
 
-(The rest of this guide has yet to be written...)
+# Windows Installation Tips
+* For the most part, there will be only one option in each step, so you'll have no choice but the defaults
+* You can select "I do not have a product key" to skip activation during install.
+* Having an active internet connection (usually under `Devices` -> `Network Adapter` in VirtualBox) will allow updates to be installed during install, which may be desired...
+ * ...However, this will prompt you to sign in or create a Microsoft account
+ * This is likely undesired behavior, so you can opt to skip this requirement by disconnecting from the internet and hitting the back arrow in the upper left corner
+* At some point, Windows will likely request that you activate it with a paid license or create a Microsoft account
+ * Means of outright bypassing this are... not advisable
+* It is generally good advice to create a VM snapshot for any OS you have in a working state. *Now would be an excellent time to do so!*
