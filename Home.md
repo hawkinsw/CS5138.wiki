@@ -17,3 +17,5 @@
 [Windows](https://github.com/hawkinsw/CS5138/wiki/Windows-Virtual-Machine-Installation-on-Windows)
 
 [Linux](https://github.com/hawkinsw/CS5138/wiki/Windows-Virtual-Machine-Installation-on-Linux)
+
+[macOS](https://github.com/hawkinsw/CS5138/wiki/Windows-Virtual-Machine-Installation-on-macOS)
