@@ -57,10 +57,10 @@ Guide uses `Version 6.1.26_Ubuntu r145957` . To check version, go to `Help` > `A
 
 # Windows Installation Tips
 * For the most part, there will be only one option in each step, so you'll have no choice but the defaults
-* You can select "I do not have a product key" to skip activation during install.
+* You can select "I do not have a product key" to skip activation during install
 * Having an active internet connection (usually under `Devices` -> `Network Adapter` in VirtualBox) will allow updates to be installed during install, which may be desired...
- * ...However, this will prompt you to sign in or create a Microsoft account
- * This is likely undesired behavior, so you can opt to skip this requirement by disconnecting from the internet and hitting the back arrow in the upper left corner
+  * ...However, this will prompt you to sign in or create a Microsoft account
+  * This is likely undesired behavior, so you can opt to skip this requirement by disconnecting from the internet and hitting the back arrow in the upper left corner
 * At some point, Windows will likely request that you activate it with a paid license or create a Microsoft account
- * Means of outright bypassing this are... not advisable
+  * Means of outright bypassing this are... not advisable
 * It is generally good advice to create a VM snapshot for any OS you have in a working state. *Now would be an excellent time to do so!*
