@@ -34,3 +34,4 @@ Doc with Screenshots for instructions above(Does not include the full Windows in
 3. Select Source: Local File System, and provide the path to the .ova file that was extracted in step #1. Click on "Next" and "Import".
 4. Power on the virtual machine.
 5. Create a snapshot from the initial state that can be rolled back to after the evaluation period ends by selecting Snapshot > Take (Ctrl+Shift+T) in the VirtualBox menu.
+Note: The vms listed on the website "expire" on March 4, 2022. While they may continue to work, it's not firmly known, so downloading the ISO may be preferable.
