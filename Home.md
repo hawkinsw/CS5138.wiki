@@ -19,3 +19,6 @@
 [Linux](https://github.com/hawkinsw/CS5138/wiki/Windows-Virtual-Machine-Installation-on-Linux)
 
 [macOS](https://github.com/hawkinsw/CS5138/wiki/Windows-Virtual-Machine-Installation-on-macOS)
+
+### Resources
+[External learning resources](https://github.com/hawkinsw/CS5138/wiki/External-Learning-Resources)
