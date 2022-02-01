@@ -22,3 +22,6 @@
 
 ### Resources
 [External learning resources](https://github.com/hawkinsw/CS5138/wiki/External-Learning-Resources)
+
+### Assignment 1 Tips and Tricks
+[vapid](https://github.com/hawkinsw/CS5138/wiki/Assignment-1:-Vapid-Tips-and-Tricks)
