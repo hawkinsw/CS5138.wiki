@@ -17,7 +17,8 @@ This sample build.sh should be sufficient for any Python users:
 ```bash
 ## Gather Dependencies
 # Install <whatever>
-pip3 install example-module-1 example-module-2 
+pip3 install example-module-1 example-module-2
+# (use pip instead of pip3 if you are on Python 2)
 
 
 ## Prepare Executable
