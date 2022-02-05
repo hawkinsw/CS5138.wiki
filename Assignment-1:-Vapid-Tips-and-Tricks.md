@@ -63,6 +63,6 @@ Example (pseudo code, never ran):
 real-build.sh > output.txt
 ```
 
-Then have you vapid executable open, read, and print the contents of `output.txt`.
+Then have your vapid executable open, read, and print the contents of `output.txt`.
 
 It won't be pretty, but if you are at the end of your rope, this just might work... but it's probably better to just ask Will to see if he can see the output on his end.
