@@ -31,3 +31,24 @@ mv your-main-python-file.py vapid
 # Set the executable bit
 chmod +x vapid
 ```
+
+## PyInstaller
+If you're planning to use PyInstaller to generate the single file executable binary and would like to get rid of all the excess generated files, the following build script format can be used:
+```
+#!/bin/bash
+
+# Verify the install of a required bootloader for PyInstaller
+apt-get -y update
+apt-get -y install zlib1g-dev
+
+# Install PyInstaller (and any other external modules you may need)
+pip3 install pyinstaller <any extra modules you may need>
+
+# Generate packaged executable in the same directory as your vapid.py
+pyinstaller --clean -F --distpath ./ vapid.py
+
+# Clean up the excess build files
+rm -r ./build
+rm vapid.spec
+```
+**Note:** If you are testing this build script on your host machine, you will need to run the build.sh file with `sudo`, but GradeScope will automatically execute the script as a root user.
