@@ -15,6 +15,7 @@ Don't bother trying to pipe your dependency installations through `yes` or use f
 
 This sample build.sh should be sufficient for any Python users:
 ```bash
+#!/bin/bash
 ## Gather Dependencies
 # Install <whatever>
 pip3 install example-module-1 example-module-2
@@ -34,7 +35,7 @@ chmod +x vapid
 
 ## PyInstaller
 If you're planning to use PyInstaller to generate the single file executable binary and would like to get rid of all the excess generated files, the following build script format can be used:
-```
+```bash
 #!/bin/bash
 
 # Verify the install of a required bootloader for PyInstaller
@@ -52,3 +53,16 @@ rm -r ./build
 rm vapid.spec
 ```
 **Note:** If you are testing this build script on your host machine, you will need to run the build.sh file with `sudo`, but GradeScope will automatically execute the script as a root user.
+
+# Getting feedback from Gradescope on build.sh
+This is an incredibly terrible workaround, but if you're desperate... you can have `build.sh` call your "real" build script and pipe that to a text file, then let a fake "vapid" executable read and print that file. You won't gain any points this way, but you are presented with diffs that should effectively allow you to read the output of when your real build script was ran.
+
+Example (pseudo code, never ran):
+```bash
+#!/bin/bash
+real-build.sh > output.txt
+```
+
+Then have you vapid executable open, read, and print the contents of `output.txt`.
+
+It won't be pretty, but if you are at the end of your rope, this just might work... but it's probably better to just ask Will to see if he can see the output on his end.
