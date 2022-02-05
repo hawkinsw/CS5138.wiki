@@ -11,6 +11,8 @@ For Python users, you will be happy to learn that both Python 2 and 3 are access
 
 **To avoid frustrations of not getting any output at all from Gradescope, don't over-complicate your build process.**
 
+Don't bother trying to pipe your dependency installations through `yes` or use flags like `--quiet` unless you're really certain some sort of interactive prompt is tripping it up.
+
 This sample build.sh should be sufficient for any Python users:
 ```bash
 ## Gather Dependencies
