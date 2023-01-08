@@ -14,7 +14,7 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 6. On the next page, I selected “Create a virtual hard disk now” and clicked Create.
 7. On the next page, I had “VDI (VirtualBox Disk Image)” selected as the hard disk file type.
 8. The next page is titled “Storage on physical hard disk.” I selected “Dynamically allocated” and clicked Next.
-9. For the size of the VM, like with the memory allocation, what one enters will be dependent upon his/her system. I entered 25GB.
+9. For the size of the VM, like with the memory allocation, what one enters will be dependent upon his/her system (**NOTE: This means it will take physical space on your drive, so enter how much you want allocated). I entered 25GB.
 10. The Kali VM that was just created should now be visible in the left section of the VirtualBox window. To install the VMs, one must now select the Kali VM (it should be highlighted when selected) > Settings (button at the top in the right section) > Storage.
 11. In this section, under “Storage Devices,” the text should read “Controller: IDE”. To the right of this text are two icons. Click the round icon.
 12. In the dialog that appears, select Add. The file explorer will appear. Navigate to the Kali ISO file that was downloaded earlier and select Open. Now select the ISO that was just opened and click OK.
