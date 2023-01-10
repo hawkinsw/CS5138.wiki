@@ -1,5 +1,5 @@
 ## Kali Linux Virtual Machine Installation on Windows
-
+### Installer Images
 1. Navigate to the link https://www.kali.org/get-kali/
 2. Select the Bare Metal box OR scroll down to the Bare Metal section. Select the version of Kali that you'd like to install: 64-bit or 32-bit (I downloaded the 64-bit version). Each of the three boxes in this section contains a "download" button at the bottom-left of the box. Select this button on  box with the "recommended" text below it (It should be the center box with the text "Installer" on it). This will begin the download of the Kali ISO file. Select the appropriate download directory (E.g., downloads folder).
 
@@ -24,4 +24,13 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 15. From there, follow the setup instructions. Once completed, Kali will be installed and available to use on your system.
 16. After installation, there are multiple settings you can twist to optimize the performance or make it more convenient. One of them is to enable the bidirectional clipboard and drag-n-drop. To do so, select your Kali Linux VM on Virtual Box -> Settings -> General -> Advanced -> Change to "Bidirectional" for Shared Clipboard and Drag'n'Drop
 17. INSTRUCTIONS DOUBLE CHECKED: Yes [X] No []
+
+### Prebuilt Image
+1. Navigate to https://www.kali.org/get-kali/#kali-virtual-machines
+2. Select/download the VirtualBox image
+3. After download completes, unzip the folder
+4. Open the resulting `.vbox` file with VirtualBox
+5. The default credentials for this virtual machine are:
+- Username: `kali`
+- Password: `kali`
 
