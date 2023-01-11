@@ -67,7 +67,7 @@ Then have your vapid executable open, read, and print the contents of `output.tx
 
 It won't be pretty, but if you are at the end of your rope, this just might work... but it's probably better to just ask Will to see if he can see the output on his end.
 
-# Steps for Installing Kali and Windows guest on Ubuntu 20.04:
+# Steps for Installing Kali and Windows guest on Ubuntu 20.04 (Edwin Cervantes):
 * First install VirtualBox via Ubuntu Software Store
 * Download Kali and extract:
 	https://www.kali.org/get-kali/#kali-virtual-machines (64 bit VBox version)
