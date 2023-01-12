@@ -21,6 +21,7 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 --- NOTE: For one student, the path was was "Choose Disk" -> "Add" (top left) -> <Select downloaded kali iso in File Explorer> -> "Choose" -> "OK"
 13. Now, while the Kali VM is highlighted in the left section, select the green arrow Start icon in the right section. The VM will start.
 14. Upon starting, a “Select startup disk” dialog may appear with a drop down. Select the kali ISO file from the drop down.
+15. Continue with the Graphical Install option when the BIOS menu pops up.
 15. From there, follow the setup instructions. Once completed, Kali will be installed and available to use on your system.
 16. After installation, there are multiple settings you can twist to optimize the performance or make it more convenient. One of them is to enable the bidirectional clipboard and drag-n-drop. To do so, select your Kali Linux VM on Virtual Box -> Settings -> General -> Advanced -> Change to "Bidirectional" for Shared Clipboard and Drag'n'Drop
 17. INSTRUCTIONS DOUBLE CHECKED: Yes [X] No []
