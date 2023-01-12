@@ -1,7 +1,7 @@
 ## Kali Linux Virtual Machine Installation on Windows
 ### Installer Images
 1. Navigate to the link https://www.kali.org/get-kali/
-2. Select the Bare Metal box OR scroll down to the Bare Metal section. Select the version of Kali that you'd like to install: 64-bit or 32-bit (I downloaded the 64-bit version). Each of the three boxes in this section contains a "download" button at the bottom-left of the box. Select this button on  box with the "recommended" text below it (It should be the center box with the text "Installer" on it). This will begin the download of the Kali ISO file. Select the appropriate download directory (E.g., downloads folder).
+2. Select the Installer Images box OR scroll down to the Installer Images section. Select the version of Kali that you'd like to install: 64-bit or 32-bit (I downloaded the 64-bit version). There will be four options displayed: Installer, Weekly, Everything, and NetInstaller. Go with "Installer," the one with the Recommended badge underneath. The bottom left button is the download button. This will begin the download of the Kali ISO file. Select the appropriate download directory (E.g., downloads folder).
 
 **NOTE: This download may take several minutes
 
