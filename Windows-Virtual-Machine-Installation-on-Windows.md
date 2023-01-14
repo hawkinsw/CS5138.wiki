@@ -8,7 +8,7 @@
 5. Click "Create installation media (USB flash drive, DVD, or ISO file) for another PC" and click "Next"
 6. Make sure "Use the recommended options for this PC" is checked and click "Next"
 7. Select "ISO file" button and click "Next"
-8. Save ".iso" file onto machine (eg. C:\Users\<User>\Downloads\windows.iso) and click "OK"
+8. Save ".iso" file onto machine (eg. C:\Users\<User>\Downloads\windows.iso) and click "OK". **Note: This will take a while**
 9. Click "Finish".  Note - the prompt may ask if you wish to burn the .iso to a disc.  A disc will not be required.
 10. Ensure you've previously installed VirtualBox (these directions will not go over the installation of this software). Open VirtualBox. Select the New button to create a new Virtual Machine (VM). A popup (dialog) box will open.
 11. Enter the name of the VM (E.g., "Win10"). Enter the folder in which the VM will reside (this may consume a large amount of space, so ensure a drive with plenty of space is selected). If on Windows, and want to change the folder where the VM will reside, make sure you run VirtualBox with administrator privileges. Select the machine type as Windows. Select the version as "Windows 10 x-bit" where x is the version of Windows that was installed (I selected 64-bit to match my ISO file download).
