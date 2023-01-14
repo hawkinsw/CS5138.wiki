@@ -2,7 +2,7 @@
 
 ### Install from ISO
 1. Navigate to "Download Windows 10" link at https://www.microsoft.com/en-us/software-download/windows10/ .
-2. On this page, click "Download tool now" and follow the instructions until the windows ISO is downloaded.
+2. On this page, click "Download now" and follow the instructions until the windows ISO is downloaded.
 3. Run downloaded "MediaCreationTool21H2.exe"
 4. Click "Accept"
 5. Click "Create installation media (USB flash drive, DVD, or ISO file) for another PC" and click "Next"
