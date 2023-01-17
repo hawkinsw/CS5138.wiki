@@ -31,7 +31,7 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 2. Select/download the VirtualBox image
 3. After download completes, unzip the folder
 4. From the welcome menu select the **Add** option
-5. Navigate to and select the previous .vbox file you unziped
+5. Navigate to and select the previous .vbox file you unziped (I would recommend moving this to a better location than Downloads, maybe C:/User/programfiles)
 6. Run the virtual machine as normal
 7. The default credentials for this virtual machine are:
 - Username: `kali`
