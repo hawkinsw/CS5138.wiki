@@ -27,14 +27,15 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 17. INSTRUCTIONS DOUBLE CHECKED: Yes [X] No []
 
 ### Prebuilt Image
-1. Navigate to https://www.kali.org/get-kali/#kali-virtual-machines
-2. Select/download the VirtualBox image
-3. After download completes, unzip the folder
-4. From the welcome menu select the **Add** option
-5. Navigate to and select the previous .vbox file you unziped (I would recommend moving this to a better location than Downloads, maybe C:/User/programfiles)
-6. You may edit the settings for the Virtual Machine to your liking. I would recommend setting Shared Clipboard and Drag'n'Drop to bidirectional, in general > advanced. You may also give your Virtual Machine more memory, if your computer is able to support it, and additional CPU cores (up to 4). Most imported settings should be acceptable, however.
-7. Run the virtual machine as normal
-8. The default credentials for this virtual machine are:
+1. Download and install the most appropriate VirtualBox version for your machine
+2. Navigate to https://www.kali.org/get-kali/#kali-virtual-machines
+3. Select/download the VirtualBox image
+4. After download completes, unzip the folder
+5. From the Virtual Box welcome menu select the **Add** option
+6. Navigate to and select the previous .vbox file you unziped (I would recommend moving this to a better location than Downloads, maybe C:/User/programfiles)
+7. You may edit the settings for the Virtual Machine to your liking. I would recommend setting Shared Clipboard and Drag'n'Drop to bidirectional, in general > advanced. You may also give your Virtual Machine more memory, if your computer is able to support it, and additional CPU cores (up to 4). Most imported settings should be acceptable, however.
+8. Run the virtual machine as normal
+9. The default credentials for this virtual machine are:
 - Username: `kali`
 - Password: `kali`
 
