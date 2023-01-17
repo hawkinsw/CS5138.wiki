@@ -32,8 +32,9 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 3. After download completes, unzip the folder
 4. From the welcome menu select the **Add** option
 5. Navigate to and select the previous .vbox file you unziped (I would recommend moving this to a better location than Downloads, maybe C:/User/programfiles)
-6. Run the virtual machine as normal
-7. The default credentials for this virtual machine are:
+6. You may edit the settings for the Virtual Machine to your liking. I would recommend setting Shared Clipboard and Drag'n'Drop to bidirectional, in general > advanced. You may also give your Virtual Machine more memory, if your computer is able to support it, and additional CPU cores (up to 4). Most imported settings should be acceptable, however.
+7. Run the virtual machine as normal
+8. The default credentials for this virtual machine are:
 - Username: `kali`
 - Password: `kali`
 
