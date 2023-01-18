@@ -5,7 +5,7 @@
 
 **NOTE: This download may take several minutes
 
-3. Go to virtualbox.org and download the most updated version of VirtualBox.
+3. Go to https://www.virtualbox.org/ and download the most updated version of VirtualBox.
 4. Once downloaded begin the installation process and select the location of where you are going to save it.
 5. Open VirtualBox and select the New button to create a new Virtual Machine (VM). A popup (dialog) box will open.
 6. Enter the name of the VM (E.g., "Kali"). Enter the folder in which the VM will reside (this may consume a large amount of space, so ensure a drive with plenty of space is selected). 
