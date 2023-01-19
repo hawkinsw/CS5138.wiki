@@ -42,3 +42,4 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 
 ## Troubleshooting
 * When starting your VM for the first time, if you get an error something along the lines of "not in hypervisor partition", you may have to change some settings in your BIOS. Follow these steps for more details: https://techsupportwhale.com/not-in-a-hypervisor-partition/
+*If you are having issues with your VM's screen resolution, you can modify the default preferences via the "View" tab in the top left of your VM's window
