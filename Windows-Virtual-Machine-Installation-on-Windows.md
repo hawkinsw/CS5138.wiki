@@ -1,7 +1,10 @@
 ## Windows Virtual Machine Installation on Windows
 ### Installing VirtualBox
-1.
-
+1. Go to https://www.virtualbox.org/ and download the most updated version of VirtualBox.
+2. Once downloaded begin the installation process and select the location of where you are going to save it.
+3. Create entries and shortcuts
+4. Click install to install necessary files and packages
+5. Install certificates if prompted then click finish when the installation has completed
 
 ### Install from ISO
 1. Navigate to "Download Windows 10" link at https://www.microsoft.com/en-us/software-download/windows10/ .
@@ -13,7 +16,7 @@
 7. Select "ISO file" button and click "Next"
 8. Save ".iso" file onto machine (eg. C:\Users\<User>\Downloads\windows.iso) and click "OK". **Note: This will take a while**
 9. Click "Finish".  Note - the prompt may ask if you wish to burn the .iso to a disc.  A disc will not be required.
-10. Ensure you've previously installed VirtualBox (these directions will not go over the installation of this software). Open VirtualBox. Select the New button to create a new Virtual Machine (VM). A popup (dialog) box will open.
+10. Ensure you've previously installed VirtualBox (these directions have been provided above). Open VirtualBox. Select the New button to create a new Virtual Machine (VM). A popup (dialog) box will open.
 11. Enter the name of the VM (E.g., "Win10"). Enter the folder in which the VM will reside (this may consume a large amount of space, so ensure a drive with plenty of space is selected). If on Windows, and want to change the folder where the VM will reside, make sure you run VirtualBox with administrator privileges. Select the machine type as Windows. Select the version as "Windows 10 x-bit" where x is the version of Windows that was installed (I selected 64-bit to match my ISO file download).
 12. The dialog's next page is for memory allocation. The value one enters for this will be dependent upon his/her system. For me, I entered 4096MB. As a recommendation, if you have at least 8GB of ram, set the memory size to at least 2048MB.
 13. On the next page, I selected “Create a virtual hard disk now” and clicked Create.
