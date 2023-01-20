@@ -8,7 +8,7 @@
 3. Go to https://www.virtualbox.org/ and download the most updated version of VirtualBox.
 4. Once downloaded begin the installation process and select the location of where you are going to save it.
 5. Create entries and shortcuts
-6. Click install to install files and packages 
+6. Click install to install necessary files and packages 
 7. Install certificates if prompted then click finish when the installation has completed 
 8. Open VirtualBox and select the New button to create a new Virtual Machine (VM). A popup (dialog) box will open.
 9. Enter the name of the VM (E.g., "Kali"). Enter the folder in which the VM will reside (this may consume a large amount of space, so ensure a drive with plenty of space is selected). 
