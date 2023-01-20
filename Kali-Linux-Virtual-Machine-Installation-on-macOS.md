@@ -10,7 +10,7 @@ VirtualBox does not run on non-Intel architectures. Since I own an M1 Macbook, I
 ## Installing Kali Linux: 
 
 1. Navigate to https://www.kali.org/get-kali.
-2. Scroll down to Kali Linux Changelog where you'll find a tab for **Apple M1**. Select the tab and download the Kali Linux iso. 
+2. Scroll down to Kali Linux Changelog where you'll find a tab for **Apple M1**. Select the tab and download the Kali Linux iso. (Note that do not select "Live Boot")
 3. Open UTM and click on **Create new Virtual Machine**.
 4. In the information tab, change the name and icon to your liking. 
 5. Open the **System** tab, select **ARM64(aarch64)** as your architecture. Allocate the RAM according to your liking. I suggest to allocate at least 2GB of RAM. 
@@ -21,3 +21,4 @@ VirtualBox does not run on non-Intel architectures. Since I own an M1 Macbook, I
 10. Go to the Drives tab and delete the drive you selected as USB containing the Kali linux iso. 
 11. Save and run the VM. 
 12. When you boot into Kali, an interactive UEFI shell will pop up. You can exit the shell by typing the command exit and press enter. From there on you can boot the device in EFI mode. To do that, click on Boot Maintenance Manager => Boot from file => NO VOLUME LABEL => EFI => kali => grubaa64.efi. 
+
