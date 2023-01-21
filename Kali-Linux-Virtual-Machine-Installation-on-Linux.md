@@ -94,7 +94,7 @@ Simple import the ova file into VirtualBox via the "import" button located in th
 
 2. Find the "Controller: IDE" with the "Empty" beneath it. This should open an "Attributes" menu to the right side of the popup. Click the CD and click "Choose a disk file" from the drop down menu. find your Kali Linux ISO.
 
-3. You should see it now use your Kali ISO in the "Controller IDE". 
+3. You should see it now use your Kali ISO in the "Controller IDE". Ensure that you allot at least 15GB of virtual size to the disk. I originally allotted 8GB and did not have the size required for the installation of various software so I had to redo my whole installation.
 
 4. Turn on your virtual machine, this should open a menu that asks if you want to do a Graphical Install. Hit your Enter key.
 
