@@ -10,7 +10,7 @@ VirtualBox does not run on non-Intel architectures. Since I own an M1 Macbook, I
 ## Installing Kali Linux: 
 
 1. Navigate to https://www.kali.org/get-kali.
-2. Scroll down to Kali Linux Changelog where you'll find a tab for **Apple M1**. Select the tab and download the Kali Linux iso. (Note that do not select "Live Boot")
+2. Scroll down to Kali Linux Changelog where you'll find a tab for **Apple M1**. Select the tab and download the Kali Linux iso. (Note that Apple Silicon version is named as ARM64, it should have a file name of **kali-linux-2022.4-installer-arm64.iso** or **kali-linux-2022.4-installer-arm32.iso**, depending on your laptop. Also note and do not select "Live Boot" option, go with installer)
 3. Open UTM and click on **Create new Virtual Machine**.
 4. In the information tab, change the name and icon to your liking. 
 5. Open the **System** tab, select **ARM64(aarch64)** as your architecture. Allocate the RAM according to your liking. I suggest to allocate at least 2GB of RAM. 
