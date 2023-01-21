@@ -3,6 +3,8 @@
 1. Navigate to the link https://www.kali.org/get-kali/
 2. Select the Installer Images box OR scroll down to the Installer Images section. Select the version of Kali that you'd like to install: 64-bit or 32-bit (I downloaded the 64-bit version). There will be four options displayed: Installer, Weekly, Everything, and NetInstaller. Go with "Installer," the one with the Recommended badge underneath. The bottom left button is the download button. This will begin the download of the Kali ISO file. Select the appropriate download directory (E.g., downloads folder).
 
+**NOTE: (Timothy Holstein): A reccomended VM software program to use would be VM work station. It is better for managing multiple virtual machines at once than VirtualBox. That said, it follows near identical install instructions in terms of grabbing an ISO and running a vm from there. I would make not in general as well to NEVER assign more than half the memory your pc has in total toward one vm. I speak from experience, the crashes will be nigh unberable.
+
 **NOTE: This download may take several minutes
 
 3. Go to https://www.virtualbox.org/ and download the most updated version of VirtualBox.
