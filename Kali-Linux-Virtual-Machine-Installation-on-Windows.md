@@ -33,9 +33,9 @@ Select the machine type as Linux. Select the version as Ubuntu x-bit where x is 
 23. INSTRUCTIONS DOUBLE CHECKED: Yes [X] No []
 
 ### Prebuilt Image
-1. Download and install the most appropriate VirtualBox version for your machine
+1. Download and install the most appropriate VirtualBox version for your machine: https://www.virtualbox.org/wiki/Downloads
 2. Navigate to https://www.kali.org/get-kali/#kali-virtual-machines
-3. Select/download the VirtualBox image
+3. Select/download the VirtualBox image (VirtualBox 64-bit is recommended)
 4. After download completes, unzip the folder
 5. From the Virtual Box welcome menu select the **Add** option
 6. Navigate to and select the previous .vbox file you unziped (I would recommend moving this to a better location than Downloads, maybe C:/User/programfiles)
