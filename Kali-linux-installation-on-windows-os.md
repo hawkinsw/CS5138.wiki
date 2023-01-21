@@ -27,3 +27,5 @@ After installing virtual box I have installed  kali linux in the virtual Box
 
 
 
+![kali linux 0](https://user-images.githubusercontent.com/47288496/213843617-0ea73666-72e0-45ad-8f3d-6cefeb485ab9.PNG)
+![kali linux 1](https://user-images.githubusercontent.com/47288496/213843618-c7d9148e-79c1-4aad-93f3-a97976b27dac.PNG)
