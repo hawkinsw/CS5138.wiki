@@ -7,7 +7,7 @@
 5. Install certificates if prompted then click finish when the installation has completed
 
 ### Install from ISO
-1. Navigate to "Download Windows 10" link at https://www.microsoft.com/en-us/software-download/windows10/ .
+1. Navigate to "Download Windows 10" link at https://www.microsoft.com/en-us/software-download/windows10ISO/ .
 2. On this page, click "Download now" and follow the instructions until the windows ISO is downloaded.
 3. Run downloaded "MediaCreationTool21H2.exe"
 4. Click "Accept"
